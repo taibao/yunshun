@@ -101,6 +101,7 @@ docker compose -f deploy/docker-compose.app.yml up -d --build
 - **角色管理**：角色 CRUD、9 组 33 项权限树、内置/超管保护、只读角色选项。
 - **操作日志**：登录/注销与后台写操作审计、列表/详情、Excel 导出、清空后保留一条审计记录。
 - **系统设置**：基本信息、Logo/默认头像上传（MinIO）、AI 配置（API Key AES-GCM 加密、掩码返回）与连接测试。
+- **学科与阶段管理**：学科 CRUD（Emoji/主题色/排序）、统计卡、阶段 CRUD 与上下排序、名称唯一校验、关联删除校验。
 
 后台页面位于 http://localhost:5174：`/users`、`/roles`、`/logs`、`/settings`。
 

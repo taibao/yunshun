@@ -18,6 +18,7 @@ import (
 	"yunshu/backend/internal/module/contract"
 	"yunshu/backend/internal/module/oplog"
 	"yunshu/backend/internal/module/setting"
+	"yunshu/backend/internal/module/subject"
 )
 
 // RegisterAll 注册全部业务模块路由。
@@ -29,9 +30,9 @@ func RegisterAll(d contract.Deps, g contract.Groups) {
 	oplog.Register(d, g, oplogService)
 	adminuser.Register(d, g, oplogService, oplogService)
 	setting.Register(d, g, oplogService)
+	subject.Register(d, g, oplogService)
 
 	// TODO: 随各模块落地逐个接入：
-	//   subject.Register(d, g)
 	//   course.Register(d, g)
 	//   ...
 }

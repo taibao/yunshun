@@ -14,6 +14,7 @@ backend/configs/config.yaml
 node_modules/
 frontend/**/dist/
 frontend/**/.vite/
+*.tsbuildinfo
 pnpm-debug.log*
 
 # IDE / OS
