@@ -1,0 +1,36 @@
+/* 设计变量：来自 prototype/css/common.css，前后台共用。 */
+:root {
+  --primary-color: #409eff;
+  --primary-dark: #337ecc;
+  --primary-light: #a0cfff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+
+  --bg-color: #f5f7fa;
+  --bg-white: #ffffff;
+  --bg-dark: #1d1e2c;
+
+  --text-primary: #303133;
+  --text-regular: #606266;
+  --text-secondary: #909399;
+  --text-placeholder: #c0c4cc;
+
+  --border-color: #dcdfe6;
+  --border-light: #e4e7ed;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-round: 20px;
+
+  --transition: all 0.3s ease;
+
+  --brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --brand-mark-gradient: linear-gradient(135deg, #8ea2ff 0%, #c9a6ff 100%);
+}

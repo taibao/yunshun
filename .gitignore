@@ -1,0 +1,26 @@
+# 环境与密钥
+.env
+.env.local
+*.pem
+*.key
+
+# Go
+backend/bin/
+backend/logs/
+backend/docs/            # swag 生成物，按需取消忽略
+backend/configs/config.yaml
+
+# Node
+node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+pnpm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
